@@ -10,7 +10,7 @@ STM32F072CBT6 · USB Type-C · gs_usb · CAN 2.0A/B · 设计最高速率 1 Mbps
 
 当前公开的是 **硬件 R1 / 外壳 R2 设计快照**。原理图、PCB 和外壳文件已完成文件级检查，尚未完成打板、上电、USB 枚举、CAN 收发及外壳实物试装。1 Mbps 为设计目标。
 
-[查看项目介绍页](docs/index.html) · [交互式 3D 预览](docs/preview.html) · [原理图 PDF](hardware/schematic.pdf) · [BOM 与贴装状态](hardware/bom/assembly.csv) · [打印模型 3MF](enclosure/models/ISO-CAN-R2.3mf)
+[查看项目介绍页](https://lizhixiaowangzi-ops.github.io/iso-can-f072/) · [交互式 3D 预览](https://lizhixiaowangzi-ops.github.io/iso-can-f072/preview.html) · [原理图 PDF](hardware/schematic.pdf) · [BOM 与贴装状态](hardware/bom/assembly.csv) · [打印模型 3MF](enclosure/models/ISO-CAN-R2.3mf)
 
 GitHub 文件页面可查看 HTML 源码。下载仓库后，用浏览器打开 docs/index.html 或 docs/preview.html，即可离线浏览和旋转模型。
 
