@@ -1,0 +1,1025 @@
+{
+  "parts": 54,
+  "pads": [
+    {
+      "ref": "C1",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C1",
+      "pin": "1",
+      "net": "USB_5V"
+    },
+    {
+      "ref": "C2",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C2",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C3",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C3",
+      "pin": "1",
+      "net": "NRST"
+    },
+    {
+      "ref": "C4",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C4",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C5",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C5",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C6",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C6",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C7",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C7",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C8",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C8",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C9",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C9",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C10",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C10",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C11",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C11",
+      "pin": "1",
+      "net": "OSC_IN"
+    },
+    {
+      "ref": "C12",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C12",
+      "pin": "1",
+      "net": "USB_5V"
+    },
+    {
+      "ref": "C13",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C13",
+      "pin": "1",
+      "net": "OSC_OUT"
+    },
+    {
+      "ref": "C14",
+      "pin": "2",
+      "net": "GND_ISO"
+    },
+    {
+      "ref": "C14",
+      "pin": "1",
+      "net": "ISO_RAW"
+    },
+    {
+      "ref": "C15",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C15",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C16",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "C16",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "C17",
+      "pin": "2",
+      "net": "GND_ISO"
+    },
+    {
+      "ref": "C17",
+      "pin": "1",
+      "net": "+5V_ISO"
+    },
+    {
+      "ref": "C18",
+      "pin": "2",
+      "net": "GND_ISO"
+    },
+    {
+      "ref": "C18",
+      "pin": "1",
+      "net": "+5V_ISO"
+    },
+    {
+      "ref": "D1",
+      "pin": "2",
+      "net": "PWR_K"
+    },
+    {
+      "ref": "D1",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "ref": "D2",
+      "pin": "1",
+      "net": "LED_RX"
+    },
+    {
+      "ref": "D2",
+      "pin": "2",
+      "net": "RX_A"
+    },
+    {
+      "ref": "D3",
+      "pin": "2",
+      "net": "LED_TX"
+    },
+    {
+      "ref": "D3",
+      "pin": "1",
+      "net": "TX_A"
+    },
+    {
+      "ref": "D4",
+      "pin": "1",
+      "net": "CANH"
+    },
+    {
+      "ref": "D4",
+      "pin": "2",
+      "net": "CANL"
+    },
+    {
+      "ref": "D4",
+      "pin": "3",
+      "net": "GND_ISO"
+    },
+    {
+      "ref": "J1",
+      "pin": "B8",
+      "net": ""
+    },
+    {
+      "ref": "J1",
+      "pin": "A5",
+      "net": "CC1"
+    },
+    {
+      "ref": "J1",
+      "pin": "B7",
+      "net": "D_N"
+    },
+    {
+      "ref": "J1",
+      "pin": "A6",
+      "net": "D_P"
+    },
+    {
+      "ref": "J1",
+      "pin": "A7",
+      "net": "D_N"
+    },
+    {
+      "ref": "J1",
+      "pin": "B6",
+      "net": "D_P"
+    },
+    {
+      "ref": "J1",
+      "pin": "A8",
+      "net": ""
+    },
+    {
+      "ref": "J1",
+      "pin": "B5",
+      "net": "CC2"
+    },
+    {
+      "ref": "J1",
+      "pin": "A1B12",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pin": "B1A12",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pin": "B4A9",
+      "net": "USB_5V"
+    },
+    {
+      "ref": "J1",
+      "pin": "A4B9",
+      "net": "USB_5V"
+    },
+    {
+      "ref": "J1",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pin": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "J1",
+      "pin": "3",
+      "net": "GND"
+    },
+    {
+      "ref": "J2",
+      "pin": "5",
+      "net": "NRST"
+    },
+    {
+      "ref": "J2",
+      "pin": "4",
+      "net": "SWCLK"
+    },
+    {
+      "ref": "J2",
+      "pin": "3",
+      "net": "SWDIO"
+    },
+    {
+      "ref": "J2",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "J2",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "J3",
+      "pin": "1",
+      "net": "CANH"
+    },
+    {
+      "ref": "J3",
+      "pin": "2",
+      "net": "CANH"
+    },
+    {
+      "ref": "J3",
+      "pin": "3",
+      "net": "CANL"
+    },
+    {
+      "ref": "J3",
+      "pin": "4",
+      "net": "CANL"
+    },
+    {
+      "ref": "J3",
+      "pin": "5",
+      "net": "GND_ISO"
+    },
+    {
+      "ref": "J3",
+      "pin": "6",
+      "net": "GND_ISO"
+    },
+    {
+      "ref": "L1",
+      "pin": "3",
+      "net": "CANL"
+    },
+    {
+      "ref": "L1",
+      "pin": "4",
+      "net": "CANH"
+    },
+    {
+      "ref": "L1",
+      "pin": "1",
+      "net": "H_RAW"
+    },
+    {
+      "ref": "L1",
+      "pin": "2",
+      "net": "L_RAW"
+    },
+    {
+      "ref": "R1",
+      "pin": "2",
+      "net": "USB_DM"
+    },
+    {
+      "ref": "R1",
+      "pin": "1",
+      "net": "DM_ESD"
+    },
+    {
+      "ref": "R2",
+      "pin": "2",
+      "net": "USB_DP"
+    },
+    {
+      "ref": "R2",
+      "pin": "1",
+      "net": "DP_ESD"
+    },
+    {
+      "ref": "R3",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R3",
+      "pin": "1",
+      "net": "CC1"
+    },
+    {
+      "ref": "R4",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "R4",
+      "pin": "1",
+      "net": "CC2"
+    },
+    {
+      "ref": "R5",
+      "pin": "2",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R5",
+      "pin": "1",
+      "net": "PWR_K"
+    },
+    {
+      "ref": "R6",
+      "pin": "2",
+      "net": "NRST"
+    },
+    {
+      "ref": "R6",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R7",
+      "pin": "2",
+      "net": "BOOT0"
+    },
+    {
+      "ref": "R7",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "ref": "R8",
+      "pin": "2",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R8",
+      "pin": "1",
+      "net": "RX_A"
+    },
+    {
+      "ref": "R9",
+      "pin": "2",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R9",
+      "pin": "1",
+      "net": "TX_A"
+    },
+    {
+      "ref": "R10",
+      "pin": "2",
+      "net": "GND_ISO"
+    },
+    {
+      "ref": "R10",
+      "pin": "1",
+      "net": "ISO_RAW"
+    },
+    {
+      "ref": "R11",
+      "pin": "2",
+      "net": "+5V_ISO"
+    },
+    {
+      "ref": "R11",
+      "pin": "1",
+      "net": "ISO_RAW"
+    },
+    {
+      "ref": "R12",
+      "pin": "2",
+      "net": "RXD"
+    },
+    {
+      "ref": "R12",
+      "pin": "1",
+      "net": "CAN_RX"
+    },
+    {
+      "ref": "R13",
+      "pin": "2",
+      "net": "TXD"
+    },
+    {
+      "ref": "R13",
+      "pin": "1",
+      "net": "CAN_TX"
+    },
+    {
+      "ref": "R14",
+      "pin": "2",
+      "net": "TXD"
+    },
+    {
+      "ref": "R14",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "R15",
+      "pin": "2",
+      "net": "CANH"
+    },
+    {
+      "ref": "R15",
+      "pin": "1",
+      "net": "H_RAW"
+    },
+    {
+      "ref": "R16",
+      "pin": "2",
+      "net": "CANL"
+    },
+    {
+      "ref": "R16",
+      "pin": "1",
+      "net": "L_RAW"
+    },
+    {
+      "ref": "R17",
+      "pin": "2",
+      "net": "CANL"
+    },
+    {
+      "ref": "R17",
+      "pin": "1",
+      "net": "TERM"
+    },
+    {
+      "ref": "SW1",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "SW1",
+      "pin": "2",
+      "net": "BOOT0"
+    },
+    {
+      "ref": "SW2",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "ref": "SW2",
+      "pin": "2",
+      "net": "NRST"
+    },
+    {
+      "ref": "SW3",
+      "pin": "1",
+      "net": "CANH"
+    },
+    {
+      "ref": "SW3",
+      "pin": "2",
+      "net": "TERM"
+    },
+    {
+      "ref": "TP1",
+      "pin": "1",
+      "net": "ISO_RAW"
+    },
+    {
+      "ref": "TP2",
+      "pin": "1",
+      "net": "GND_ISO"
+    },
+    {
+      "ref": "U1",
+      "pin": "1",
+      "net": "D_N"
+    },
+    {
+      "ref": "U1",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "U1",
+      "pin": "3",
+      "net": "D_P"
+    },
+    {
+      "ref": "U1",
+      "pin": "4",
+      "net": "DP_ESD"
+    },
+    {
+      "ref": "U1",
+      "pin": "5",
+      "net": "USB_5V"
+    },
+    {
+      "ref": "U1",
+      "pin": "6",
+      "net": "DM_ESD"
+    },
+    {
+      "ref": "U2",
+      "pin": "5",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U2",
+      "pin": "4",
+      "net": ""
+    },
+    {
+      "ref": "U2",
+      "pin": "3",
+      "net": "USB_5V"
+    },
+    {
+      "ref": "U2",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "U2",
+      "pin": "1",
+      "net": "USB_5V"
+    },
+    {
+      "ref": "U3",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U3",
+      "pin": "2",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "3",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "4",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "5",
+      "net": "OSC_IN"
+    },
+    {
+      "ref": "U3",
+      "pin": "6",
+      "net": "OSC_OUT"
+    },
+    {
+      "ref": "U3",
+      "pin": "7",
+      "net": "NRST"
+    },
+    {
+      "ref": "U3",
+      "pin": "8",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pin": "9",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U3",
+      "pin": "10",
+      "net": "LED_RX"
+    },
+    {
+      "ref": "U3",
+      "pin": "11",
+      "net": "LED_TX"
+    },
+    {
+      "ref": "U3",
+      "pin": "12",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "13",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "14",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "15",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "16",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "17",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "18",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "19",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "20",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "21",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "22",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "23",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pin": "24",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U3",
+      "pin": "25",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "26",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "27",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "28",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "29",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "30",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "31",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "32",
+      "net": "USB_DM"
+    },
+    {
+      "ref": "U3",
+      "pin": "33",
+      "net": "USB_DP"
+    },
+    {
+      "ref": "U3",
+      "pin": "34",
+      "net": "SWDIO"
+    },
+    {
+      "ref": "U3",
+      "pin": "35",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pin": "36",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U3",
+      "pin": "37",
+      "net": "SWCLK"
+    },
+    {
+      "ref": "U3",
+      "pin": "38",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "39",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "40",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "41",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "42",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "43",
+      "net": ""
+    },
+    {
+      "ref": "U3",
+      "pin": "44",
+      "net": "BOOT0"
+    },
+    {
+      "ref": "U3",
+      "pin": "45",
+      "net": "CAN_RX"
+    },
+    {
+      "ref": "U3",
+      "pin": "46",
+      "net": "CAN_TX"
+    },
+    {
+      "ref": "U3",
+      "pin": "47",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pin": "48",
+      "net": "+3V3"
+    },
+    {
+      "ref": "U4",
+      "pin": "1",
+      "net": "GND"
+    },
+    {
+      "ref": "U4",
+      "pin": "2",
+      "net": "USB_5V"
+    },
+    {
+      "ref": "U4",
+      "pin": "4",
+      "net": "GND_ISO"
+    },
+    {
+      "ref": "U4",
+      "pin": "5",
+      "net": "ISO_RAW"
+    },
+    {
+      "ref": "U4",
+      "pin": "8",
+      "net": ""
+    },
+    {
+      "ref": "U5",
+      "pin": "5",
+      "net": "GND_ISO"
+    },
+    {
+      "ref": "U5",
+      "pin": "6",
+      "net": "L_RAW"
+    },
+    {
+      "ref": "U5",
+      "pin": "7",
+      "net": "H_RAW"
+    },
+    {
+      "ref": "U5",
+      "pin": "8",
+      "net": "+5V_ISO"
+    },
+    {
+      "ref": "U5",
+      "pin": "4",
+      "net": "GND"
+    },
+    {
+      "ref": "U5",
+      "pin": "3",
+      "net": "TXD"
+    },
+    {
+      "ref": "U5",
+      "pin": "2",
+      "net": "RXD"
+    },
+    {
+      "ref": "U5",
+      "pin": "1",
+      "net": "+3V3"
+    },
+    {
+      "ref": "Y1",
+      "pin": "1",
+      "net": "OSC_IN"
+    },
+    {
+      "ref": "Y1",
+      "pin": "2",
+      "net": "GND"
+    },
+    {
+      "ref": "Y1",
+      "pin": "3",
+      "net": "OSC_OUT"
+    },
+    {
+      "ref": "Y1",
+      "pin": "4",
+      "net": "GND"
+    }
+  ],
+  "tracks": 323,
+  "vias": 45,
+  "ratlines": 0,
+  "drc": [],
+  "drcPass": true,
+  "outline": [
+    [
+      0,
+      49.2126,
+      "L",
+      0,
+      394.8819,
+      -37.2047,
+      394.8819,
+      -37.2047,
+      746.8504,
+      0,
+      746.8504,
+      0,
+      1092.5197,
+      "ARC",
+      -90,
+      49.2126,
+      1141.7323,
+      "L",
+      2273.622,
+      1141.7323,
+      "ARC",
+      -90,
+      2322.8346,
+      1092.5197,
+      "L",
+      2322.8346,
+      49.2126,
+      "ARC",
+      -90,
+      2273.622,
+      0,
+      "L",
+      49.2126,
+      0,
+      "ARC",
+      -90,
+      0,
+      49.2126
+    ]
+  ],
+  "schematicPadNetMatch": true,
+  "observedAt": "2026-12-22T05:53:10.072Z",
+  "padCount": 194
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Top",
+    "size": [
+      63,
+      33.42,
+      11.9
+    ],
+    "triangles": 24514,
+    "volume": 5470.74844071454,
+    "components": 1
+  },
+  {
+    "name": "Bottom",
+    "size": [
+      63,
+      33,
+      6.725
+    ],
+    "triangles": 10814,
+    "volume": 3970.909551563365,
+    "components": 1
+  },
+  {
+    "name": "Button_1",
+    "size": [
+      4.3,
+      4.3,
+      8.1
+    ],
+    "triangles": 672,
+    "volume": 47.93456220397382,
+    "components": 1
+  },
+  {
+    "name": "Button_2",
+    "size": [
+      4.3,
+      4.3,
+      8.1
+    ],
+    "triangles": 672,
+    "volume": 47.93455831906144,
+    "components": 1
+  }
+]

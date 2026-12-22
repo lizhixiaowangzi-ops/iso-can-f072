@@ -1,0 +1,16 @@
+{
+  "name": "iso-can-f072-enclosure",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "build:preview": "node build-preview.cjs",
+    "build:models": "node print-R2.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "manifold-3d": "4.0.0"
+  }
+}

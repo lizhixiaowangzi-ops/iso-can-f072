@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "localMarkdownLinks": true,
+    "localPathAndSecretPatternScan": true,
+    "pcb": {
+      "parts": 54,
+      "padCount": 194,
+      "ratlines": 0,
+      "drcPass": true,
+      "schematicPadNetMatch": true
+    },
+    "offlineIntroductionImagesLoaded": true,
+    "mobileLayoutWithinViewport": true,
+    "offlineInteractivePreviewLoaded": true
+  },
+  "limits": [
+    "No board-level hardware test",
+    "No physical enclosure fit test",
+    "No Bambu Studio slicing performed"
+  ],
+  "date": "2026-12-22T06:04:59.041Z"
+}

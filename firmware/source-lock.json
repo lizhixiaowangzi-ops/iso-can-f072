@@ -1,0 +1,42 @@
+{
+  "upstream": "https://github.com/candle-usb/candleLight_fw",
+  "commit": "c472b91232925f914a396c1493dc48d1c9887089",
+  "target": "CONVERTDEVICE_xCAN_fw",
+  "files": [
+    {
+      "file": "include/config.h",
+      "localSha256": "c6037cfc4b9fb4de6dd7700ba7bf8a9174a7966e744f907d2fd69ce8eb104521",
+      "upstreamSha256": "c6037cfc4b9fb4de6dd7700ba7bf8a9174a7966e744f907d2fd69ce8eb104521",
+      "matches": true,
+      "url": "https://github.com/candle-usb/candleLight_fw/blob/c472b91232925f914a396c1493dc48d1c9887089/include/config.h"
+    },
+    {
+      "file": "src/device/device_f0.c",
+      "localSha256": "52540d2b731655192e5287f07ceab5c20fdda54e18aee516969bdcb3f1c3074f",
+      "upstreamSha256": "52540d2b731655192e5287f07ceab5c20fdda54e18aee516969bdcb3f1c3074f",
+      "matches": true,
+      "url": "https://github.com/candle-usb/candleLight_fw/blob/c472b91232925f914a396c1493dc48d1c9887089/src/device/device_f0.c"
+    },
+    {
+      "file": "src/usbd_conf.c",
+      "localSha256": "6e741048e30bfe706c625b2b800051e2f2fd5c3b599bcfcdc46cd607caf051d1",
+      "upstreamSha256": "6e741048e30bfe706c625b2b800051e2f2fd5c3b599bcfcdc46cd607caf051d1",
+      "matches": true,
+      "url": "https://github.com/candle-usb/candleLight_fw/blob/c472b91232925f914a396c1493dc48d1c9887089/src/usbd_conf.c"
+    },
+    {
+      "file": "src/boards/legacy.c",
+      "localSha256": "ab472ec2dd330800f9aa9ac7c6f50a945064e61fe6349a42ccacab1fcc095406",
+      "upstreamSha256": "ab472ec2dd330800f9aa9ac7c6f50a945064e61fe6349a42ccacab1fcc095406",
+      "matches": true,
+      "url": "https://github.com/candle-usb/candleLight_fw/blob/c472b91232925f914a396c1493dc48d1c9887089/src/boards/legacy.c"
+    },
+    {
+      "file": "CMakeLists.txt",
+      "localSha256": "ab2a1009e08464c6702fc65f972b96c320ae27bbc56bf1d944101883cd0346e7",
+      "upstreamSha256": "ab2a1009e08464c6702fc65f972b96c320ae27bbc56bf1d944101883cd0346e7",
+      "matches": true,
+      "url": "https://github.com/candle-usb/candleLight_fw/blob/c472b91232925f914a396c1493dc48d1c9887089/CMakeLists.txt"
+    }
+  ]
+}
